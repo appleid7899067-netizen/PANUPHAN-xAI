@@ -48,11 +48,8 @@ const moveBuildEntry = async (
 };
 
 const unpackClientDirectoryOnce = async () => {
-  if (process.env.CLOUDFLARE_PAGES) {
-    // CF Pages builder handles static assets directly from build/
-    return;
-  }
-
+  // Always flatten build/client/* up into build/ — `wrangler pages deploy build`
+  // uploads the directory as-is, so a nested client/ folder would 404.
   const fs = await import("fs");
   const path = await import("path");
 

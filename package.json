@@ -7,11 +7,11 @@
   "type": "module",
   "repository": {
     "type": "git",
-    "url": "https://github.com/OpenHands/OpenHands"
+    "url": "https://github.com/appleid7899067-netizen/PANUPHAN-xAI"
   },
-  "homepage": "https://github.com/OpenHands/OpenHands#readme",
+  "homepage": "https://github.com/appleid7899067-netizen/PANUPHAN-xAI#readme",
   "bugs": {
-    "url": "https://github.com/OpenHands/OpenHands/issues"
+    "url": "https://github.com/appleid7899067-netizen/PANUPHAN-xAI/issues"
   },
   "bin": {
     "agent-canvas": "bin/agent-canvas.mjs"
@@ -28,7 +28,6 @@
     "@monaco-editor/react": "4.7.0",
     "@openhands/extensions": "0.46.0",
     "@openhands/typescript-client": "1.69.0",
-    "@cloudflare/react-router": "^1.0.1",
     "@react-router/node": "8.5.3",
     "@tailwindcss/vite": "4.3.5",
     "@tanstack/react-query": "5.108.5",
@@ -194,8 +193,7 @@
     "tailwindcss": "4.3.5",
     "typescript": "7.0.2",
     "vite-plugin-svgr": "5.2.0",
-    "vitest": "5.1.2",
-    "@cloudflare/react-router": "^1.0.1"
+    "vitest": "5.1.2"
   },
   "packageManager": "npm@11.12.1",
   "volta": {
